@@ -4,7 +4,7 @@
   "description": "simulation of the card game war",
   "main": "war.js",
   "dependencies": {
-    "papaparse": "^5.2.0"
+    "papaparse": "^5.7.1"
   },
   "devDependencies": {},
   "scripts": {
